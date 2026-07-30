@@ -1,0 +1,19 @@
+{
+  "name": "week3-ex01-nodejs-routes",
+  "version": "1.0.0",
+  "description": "TechVibe Express API routes for products and employees.",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

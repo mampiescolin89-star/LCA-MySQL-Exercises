@@ -1,0 +1,14 @@
+{
+  "name": "week3-ex02-nodejs-mysql",
+  "version": "1.0.0",
+  "description": "TechVibe Node.js and MySQL CRUD exercise",
+  "main": "index.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.12.0"
+  }
+}
